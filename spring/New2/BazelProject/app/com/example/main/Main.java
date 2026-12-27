@@ -19,7 +19,7 @@
 //So first thing first,what I'm going to do is i'm going to,let's say,create an app folder inside and
 //apart from the app folder,i'm going to create one more folder,let's say utils or lib anything you can.
 
-//Then generally what you might have seen,people making the Java folder structure as form example,this kind of stuff,right?
+//Then generally what you might have seen,people making the Java folder structure as pom xml,this kind of stuff,right?
 
 //So I'll make maybe let's say a similar kind of a structure.
 //folder structure : (Use command-> tree)
@@ -44,20 +44,20 @@
 //     │       │       └── example
 //     │       │           └── main
 //     │       │               └── Main.java
-//     │       └── utils
-//     │           └── com
-//     │               └── example
-//     │                   └── lib
-//     │                       └── Greeting.java
+//     │       ├── utils
+//     │       │   └── com
+//     │       │       └── example
+//     │       │           └── lib
+//     │       │               └── Greeting.java
+//     │       └── workspace
 //     └── README.md
 
-// 15 directories, 12 files
+// 15 directories, 13 files
 
 //We don't want to be in a situation where we care about another path and should stay in a folder to compile.
 //Lets just think about it,If you want to compile the main,you dont want to be in a situation that ,okay,
 //always you should be in outside of the folder,you don't want to be into that kind of like a situation right so.
 //You can define whatever level of  packaging you want.
-
 
 //-------------------------------------------------------------------------
 
@@ -69,6 +69,21 @@
 
 //-------------------------------------------------------------------------
 
+// Now what bazel says that if you want to bazel to technically work,in the root directory,you have to make a workspace file with file name 'WORKSPACE' with no extension name
+//And as of now ,you do not need to do anything with this workspace file because there is no third-party code interaction,so you can keep this code empty,but for now this workspace file is going to stay here in BazelProject
+//The moment you will create a WORKSPACE file,you can see the system is already making some module.bazel file ,module.bazel.lock file
+//Some extra files will be also created because Bazel is getting set up in my machine.
+//So ignore all of these files,just that you need to keep a workspace file in case you also want third party interaction like you want to download some things from third party,then maybe workspace and all will  be required but existence of  these files required so you can say it is a boilerplate that you need.
+//And technically this is not the important part of bazel.
+//What bazel says that in order to configure the build system of bazel,you have to create a file called as the 'build' file.
+//This is very similar to you pom.xml that you might have seen in Maven or let's say the gradle file that you might have seen in gradle and all.
+//But this build file is very interesting.
+//And this is going to help you in order to structure a lot of things in your code
+//So lets see how we can make a build file.
+//So lets say we are going to go inside this lib folder so where we should make this particular build file.
+//So inside the utils folder,I am going to create a new file,and i will call it as a build file.
+//You can call it as build.bazel or you can just name it build.
+//-------------------------------------------------------------------------
 
 package com.example.main;
 
