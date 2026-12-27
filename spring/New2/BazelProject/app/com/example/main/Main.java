@@ -80,9 +80,15 @@
 //But this build file is very interesting.
 //And this is going to help you in order to structure a lot of things in your code
 //So lets see how we can make a build file.
-//So lets say we are going to go inside this lib folder so where we should make this particular build file.
-//So inside the utils folder,I am going to create a new file,and i will call it as a build file.
-//You can call it as build.bazel or you can just name it build.
+//So lets say we are going to go inside this lib folder so where we should make this particular 'build' file.
+//So inside the utils folder,I am going to create a new file,and i will call it as a 'build' file.
+//You can call it as build.bazel or you can just name it 'build'.Anything will work.
+//If you just name it 'build',then also 'bazel' will be able to recognize it.
+//If you make a build.bazel file ,then  also bazel will be able to recognize it.
+
+//
+//
+//
 //-------------------------------------------------------------------------
 
 package com.example.main;

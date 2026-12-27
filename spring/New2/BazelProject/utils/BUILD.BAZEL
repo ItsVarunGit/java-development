@@ -1,0 +1,33 @@
+<!-- #part 2 -->
+<!---------------------------------------------------------------------->
+<!--Now what should  go inside this build file?-->
+<!-- Now you can see this build file is in the utils folder. -->
+<!-- So what technically you are going to do is this build file is going to consider utils as a separate level project only.  -->
+
+<!-- And can you see code  inside Utils?We are going to using it as library -->
+<!--It  is not going to be a final executable ,right?-->
+<!-- The final executable is going to be created by '''spring/New2/BazelProject/app/com/example/main/Main.java'''-->
+<!-- 'spring/New2/BazelProject/utils/com/example/lib/Greeting.java' is going to be just a library -->
+<!-- So,What you can try to define this utils folder as a java library. -->
+<!-- Because a java library is going to be a set of codes that is going
+to be used as a dependency in some final executable -->
+
+
+
+<!-- So how do you define a java library? -->
+<!-- So  syntax of bazel is very simple.-->
+<!-- google its syntax for java  -->
+<!-- so there is a method called java_library() available in your build.bazel file -->
+<!-- You can call this function and you can pass a particular set of arguments. -->
+<!---------------------------------------------------------------------->
+
+java_library(
+    name="utils", <!-- first argument is name of library  -->
+
+    srcs=["com/example/lib/Greeting.java"] ,<!-- what are the set of files you want to be considered inside this java library? -->
+
+
+                 
+
+)
+<!---------------------------------------------------------------------->
