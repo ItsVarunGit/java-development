@@ -21,12 +21,24 @@ to be used as a dependency in some final executable -->
 <!-- You can call this function and you can pass a particular set of arguments. -->
 <!---------------------------------------------------------------------->
 
+<!--(line 24) This is java library set up with us -->
+
+<!-- (line 26) What you can do is? you can use this java library in another project -->
+
+
 java_library(
     name="utils", <!-- first argument is name of library  -->
+    srcs=["com/example/lib/Greeting.java"] <!-- what are the set of files you want to be considered inside this java library,this is array of locations of files for multiple files otherwise use one element for single file --><!--If you have multiple files,you can corresponding change the sources-->,
+    <!-- line 24 -->
+    <!-- line 26 -->
+    <!-- You can consider '/home/varun-tiwari/Desktop/spring/New2/BazelProject/app' as a separate project  -->
+    <!-- And this type ,we are going to create another build file -->
 
-    srcs=["com/example/lib/Greeting.java"] ,<!-- what are the set of files you want to be considered inside this java library? -->
+
+<!-- This is java library set up with us -->
 
 
+    
                  
 
 )

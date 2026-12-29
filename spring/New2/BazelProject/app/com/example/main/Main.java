@@ -1,7 +1,7 @@
 // #Part 1
 //-------------------------------------------------------------------------
 //Bazel claims that it tries to keep things simple and you
-//  need very less time to onboard yourself to Bazel.
+//need very less time to onboard yourself to Bazel.
 //-------------------------------------------------------------------------
 
 //We will use vscode as of now,because again,
