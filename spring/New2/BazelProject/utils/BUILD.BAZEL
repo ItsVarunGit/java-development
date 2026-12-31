@@ -26,20 +26,29 @@ to be used as a dependency in some final executable -->
 <!-- (line 26) What you can do is? you can use this java library in another project -->
 
 
-java_library(
+<!--(line 29)-->java_library(
     name="utils", <!-- first argument is name of library  -->
-    srcs=["com/example/lib/Greeting.java"] <!-- what are the set of files you want to be considered inside this java library,this is array of locations of files for multiple files otherwise use one element for single file --><!--If you have multiple files,you can corresponding change the sources-->,
+    srcs=["com/example/lib/Greeting.java"] )<!-- what are the set of files 
+    you want to be considered inside this java library,
+    this is array of locations of files for multiple files
+     otherwise use one element for single file -->
+    <!--If you have multiple files,you can corresponding change the sources-->,
     <!-- line 24 -->
     <!-- line 26 -->
     <!-- You can consider '/home/varun-tiwari/Desktop/spring/New2/BazelProject/app' as a separate project  -->
     <!-- And this type ,we are going to create another build file -->
 
 
-<!-- This is java library set up with us -->
+<!-- with this four lines you made this another one project within having Java library inside it -->
 
+
+<!-- One important thing:As of now ,these two projects(/home/varun-tiwari/Desktop/spring/New2/BazelProject/app) and (spring/New2/BazelProject/utils) are not connected because you can see.
+ Here(line 29) I have nowhere talked about anything around Main.java(/home/varun-tiwari/Desktop/spring/New2/BazelProject/app/com/example/main/Main.java) -->
 
     
                  
+ <!-- We'will see how we are going to correct it -->
+  <!-- But this is the basic bare minimum setup of a build file in basket -->
 
-)
+
 <!---------------------------------------------------------------------->
