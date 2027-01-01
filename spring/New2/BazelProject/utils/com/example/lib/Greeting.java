@@ -1,7 +1,7 @@
 package com.example.lib;
 
 /**
- * Greeting
+ * Greeting.java
  */
 public class Greeting {
     public static void SayHello(String statement) {
